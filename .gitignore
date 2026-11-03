@@ -1,0 +1,8 @@
+data/
+dash_assets/
+.idea/
+__pycache__/
+*.pyc
+*.parquet
+*.joblib
+*.csv
